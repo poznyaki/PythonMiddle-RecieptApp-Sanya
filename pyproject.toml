@@ -1,0 +1,16 @@
+[project]
+name = "receipt-project"
+version = "0.1.0"
+description = "Add your description here"
+authors = [
+    { name = "Kyrylo", email = "pinchukkg@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = []
+
+[project.scripts]
+receipt-project = "receipt_project:main"
+
+[build-system]
+requires = ["uv_build>=0.12.23,<0.13.0"]
+build-backend = "uv_build"
